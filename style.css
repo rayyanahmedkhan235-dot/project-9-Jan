@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: lightgray;
+    position: relative;
+}
+.container{
+background-color:rgba(255,255,255, 0.5);
+height: 350px;
+width: 250px;
+border: 2px solid;
+border-radius: 5px;
+left: 360px;
+top: 125px;
+color:black;
+position: relative;
+transition: transform 4s ease-in-out infinite;
+animation-iteration-count: infinite;
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+animation-name: card;
+animation-duration: 4s;
+animation-delay: 1.5s;
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+img{
+    border: 1px;
+    border-radius: 50%;
+    height: 100px;
+    top: 10px;
+    left: 70px;
+}
+.name{
+    font-weight: bold;
+    top: 30px;
+    padding-left: 80px;
+    font-size: 25px;
+}
+.role{
+    font-weight: 7;
+    top: 28px;
+    padding-left: 65px;
+    font-size: 22px;
+}
+.container:hover{
+    box-shadow:darkblue;
+
+}
+img:hover{
+    transform: scale(115%);
+    border: 1px solid;
+}
+button{
+    font-size: 24px;
+    background-color: rgb(31, 31, 216);
+    top: 80px;
+    left: 76px;
+    border: none;
+    border-radius: 5px;
+    padding: 2px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+button:hover{
+    font-size: 25px;
+    color:rgb(31, 31, 216) ;
+    background-color: black;
+    cursor: pointer;
+}
+@keyframes card{
+  0%, 100% {
+    transform: scale(1);}
+    50%{
+        transform: scale(1.03);
+    }
+  
+}
+h1{
+    margin-top: 20px;
+    margin-left: 50px;
+text-decoration: underline;
+animation-name: heading;
+animation-duration: 3s;
+animation-delay: 1s;
+}
+@keyframes heading{
+    0%{
+        color: #000;
+    }
+    30%{
+        color: red;
+    }
+    80%{
+        color: brown;
+    }
+    100%{
+        color: #000;
+    }
+}
